@@ -1,0 +1,15 @@
+﻿字段,值
+n_samples,251
+n_tokens,29528
+n_topics,79
+n_distinct_texts,209
+reference,VAST proxy weights only
+seed,20260906
+bootstrap_resamples,5000
+positive_reference,vast_weights > 0
+predicted_protection,importance_scores >= 5
+fixed_budget,round-half-up 25% per sample; expected uniform ties
+aggregation,macro sample means; repeated runs averaged per sample; fixed models equally weighted
+models,"[""GPT"",""Gemini""]"
+manifest,2.指标计算程序/运行清单.tsv
+baselines,true

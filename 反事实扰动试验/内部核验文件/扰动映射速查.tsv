@@ -1,0 +1,201 @@
+case_id	sample_id	operation	target_indices_0based	target_tokens	replacement_tokens
+CF011	SS0015	Reversal	50	worse	better
+CF050	SS0015	Deletion	110	truly	
+CF098	SS0015	Meaning-preserving	17	meaningful	worthwhile
+CF137	SS0015	Deletion	15	not	
+CF196	SS0015	Scope alteration	68,69,70	more than just	only
+CF001	SS0018	Meaning-preserving	25	protected	safeguarded
+CF071	SS0018	Misattribution	29,30	media persons	the couple themselves
+CF079	SS0018	Deletion	42	so	
+CF111	SS0018	Reversal	23,24,25	must be protected	may be violated
+CF161	SS0018	Deletion	17,18,19	out of nowhere	
+CF023	SS0019	Reversal	54,55	needs to	need not
+CF064	SS0019	Deletion	63	significant	
+CF124	SS0019	Misattribution	1,2	Karina Gallardo	the farm laborers
+CF178	SS0019	Scope alteration	45	only	
+CF189	SS0019	Meaning-preserving	49	temporary	short-term
+CF014	SS0025	Reversal	66,67,68	getting rid of	promoting
+CF065	SS0025	Meaning-preserving	69	fair	equitable
+CF082	SS0025	Deletion	114	not	
+CF142	SS0025	Scope alteration	15	Usually	Always
+CF146	SS0025	Deletion	36	much	
+CF007	SS0053	Deletion	2	rich	
+CF094	SS0053	Reversal	46	confiscated	left untouched
+CF143	SS0053	Reversal	24	guaranteed	denied
+CF167	SS0053	Scope alteration	5	all	some of
+CF197	SS0053	Meaning-preserving	15	deny	refuse
+CF056	SS0061	Scope alteration	93	only	partly
+CF059	SS0061	Deletion	126	absolutely	
+CF119	SS0061	Reversal	66	best	worst
+CF122	SS0061	Deletion	157	not	
+CF199	SS0061	Meaning-preserving	29	awful	terrible
+CF009	SS0090	Deletion	164	very	
+CF027	SS0090	Reversal	118	misleading	accurate
+CF058	SS0090	Meaning-preserving	183	scrutinized	examined closely
+CF084	SS0090	Scope alteration	179,180	every label	some labels
+CF176	SS0090	Deletion	112,113	at all	
+CF003	SS0091	Deletion	88	long	
+CF012	SS0091	Meaning-preserving	42	hardest	most difficult
+CF069	SS0091	Reversal	100	fewer	more
+CF088	SS0091	Scope alteration	23,24	the only	one
+CF160	SS0091	Deletion	57	not	
+CF039	SS0113	Deletion	10	early	
+CF055	SS0113	Misattribution	55,56	my sister	I
+CF068	SS0113	Meaning-preserving	129	teams	squads
+CF109	SS0113	Reversal	115,116	but not	and also
+CF168	SS0113	Scope alteration	79,80,81	in large part	entirely
+CF015	SS0136	Deletion	6	fondly	
+CF110	SS0136	Scope alteration	41	always	sometimes
+CF159	SS0136	Reversal	35	respected	discouraged
+CF163	SS0136	Meaning-preserving	47	advice	guidance
+CF183	SS0136	Deletion	0	Unconditional	
+CF036	SS0138	Deletion	20	new	
+CF053	SS0138	Meaning-preserving	25	portable	mobile
+CF083	SS0138	Reversal	50	provide	fail
+CF113	SS0138	Deletion	35	n't	
+CF147	SS0138	Scope alteration	0,1,2	As soon as	Long before
+CF102	SS0157	Deletion	3	beautiful	
+CF154	SS0157	Misattribution	21	I	my midwife
+CF164	SS0157	Scope alteration	43	All	Some
+CF175	SS0157	Reversal	46	have	be denied
+CF188	SS0157	Meaning-preserving	48	opportunity	chance
+CF031	SS0166	Meaning-preserving	56,57	post op	post-operative
+CF080	SS0166	Deletion	79	n't	
+CF091	SS0166	Scope alteration	150	any	most
+CF095	SS0166	Deletion	172	terribly	
+CF112	SS0166	Reversal	5	Doubtful	Certainly
+CF033	SS0178	Deletion	95	solid	
+CF066	SS0178	Reversal	32	easily	never
+CF123	SS0178	Meaning-preserving	9,10	plenty of	ample
+CF156	SS0178	Deletion	15	no	
+CF181	SS0178	Misattribution	113,114,115,117	Toyota step aside Nissan	Nissan step aside , Toyota
+CF005	SS0236	Deletion	30	really	
+CF018	SS0236	Scope alteration	62,63,64,65,66	always there even on cloudy	only there on sunny
+CF047	SS0236	Reversal	96	independent	dependent
+CF116	SS0236	Meaning-preserving	82,83	electric car	EV
+CF121	SS0236	Reversal	37,38,39,40	absorb the energy into	drain the energy from
+CF010	SS0259	Reversal	94	improve	deteriorate
+CF086	SS0259	Reversal	4,5,6	take and pass	be exempt from taking and passing
+CF120	SS0259	Scope alteration	17,18,19,20,21,22,23	If they do as well or better	Regardless of how they perform
+CF134	SS0259	Deletion	63	accrued	
+CF155	SS0259	Meaning-preserving	34,35	per day	daily
+CF030	SS0274	Deletion	13	Not	
+CF037	SS0274	Deletion	24	particularly	
+CF041	SS0274	Meaning-preserving	60	inoculated	vaccinated
+CF048	SS0274	Scope alteration	54,55	overwhelming majority	small minority
+CF131	SS0274	Reversal	8	little	great
+CF054	SS0277	Reversal	112,113	subtract from	add to
+CF087	SS0277	Meaning-preserving	98,99	fixed sum	constant total
+CF097	SS0277	Reversal	125,127,128,129	cost not a benefit	benefit , not a cost
+CF166	SS0277	Deletion	15	all	
+CF169	SS0277	Scope alteration	21	exclusively	partly
+CF008	SS0283	Reversal	87	less	more
+CF046	SS0283	Deletion	136	properly	
+CF132	SS0283	Meaning-preserving	62	shoulder	bear
+CF187	SS0283	Deletion	25	not	
+CF192	SS0283	Scope alteration	78	everyone	some people
+CF078	SS0304	Scope alteration	128,129,130,131,132	only they have THE TRUE	they have one possible
+CF125	SS0304	Misattribution	40	your	my
+CF148	SS0304	Deletion	44	extremely	
+CF158	SS0304	Reversal	143,144	lost all	gained great
+CF193	SS0304	Meaning-preserving	144	all	every bit of
+CF038	SS0308	Meaning-preserving	85	initiative	program
+CF106	SS0308	Scope alteration	68	some	all
+CF126	SS0308	Reversal	11	good	bad
+CF133	SS0308	Misattribution	57,58,59	customers and employees	competitors and suppliers
+CF194	SS0308	Deletion	20	definitely	
+CF021	SS0311	Reversal	53	right	wrong
+CF042	SS0311	Meaning-preserving	63	reduce	cut
+CF162	SS0311	Reversal	150	more	less
+CF172	SS0311	Scope alteration	42,43	everyone desires	few people desire
+CF173	SS0311	Deletion	73	whole	
+CF013	SS0334	Misattribution	27	she	my mother
+CF035	SS0334	Meaning-preserving	14,15,16,17,18,19,20	treated both books and people with respect	showed respect for both books and people
+CF104	SS0334	Scope alteration	86	all	some of
+CF107	SS0334	Deletion	80	incredibly	
+CF127	SS0334	Reversal	68,69	a huge	an insignificant
+CF024	SS0336	Deletion	36,37,38	a lot of	
+CF028	SS0336	Reversal	133	their	no
+CF075	SS0336	Deletion	27	not	
+CF114	SS0336	Meaning-preserving	134	obligation	duty
+CF200	SS0336	Scope alteration	85	primarily	solely
+CF016	SS0355	Scope alteration	0	Most	Some
+CF070	SS0355	Deletion	8	n't	
+CF074	SS0355	Meaning-preserving	55,57	one line	single-line
+CF149	SS0355	Deletion	65	still	
+CF182	SS0355	Reversal	85,86	do n't	
+CF025	SS0366	Scope alteration	36	everyone	a select few
+CF077	SS0366	Deletion	40	never	
+CF096	SS0366	Deletion	50	MD	
+CF151	SS0366	Meaning-preserving	44	profitable	profit-making
+CF184	SS0366	Reversal	12	never	routinely
+CF006	SS0369	Meaning-preserving	73	astounded	astonished
+CF029	SS0369	Reversal	191	Maybe	Certainly
+CF085	SS0369	Deletion	18	actually	
+CF092	SS0369	Reversal	8	dumber	smarter
+CF108	SS0369	Deletion	25	not	
+CF004	SS0395	Meaning-preserving	24	responsibility	duty
+CF034	SS0395	Scope alteration	26,27,28,29	the entire adult population	only parents of schoolchildren
+CF089	SS0395	Deletion	54	not	
+CF135	SS0395	Deletion	5	not	
+CF177	SS0395	Deletion	14	simply	
+CF043	SS0410	Scope alteration	137	all	some
+CF076	SS0410	Reversal	9	central	irrelevant
+CF101	SS0410	Reversal	162,163,164	plagiarism or poor	originality or high
+CF118	SS0410	Meaning-preserving	131	structured	organized
+CF191	SS0410	Deletion	82	very	
+CF057	SS0431	Deletion	45	lethally	
+CF099	SS0431	Deletion	66	n't	
+CF105	SS0431	Scope alteration	36,37	Prior to	During
+CF115	SS0431	Misattribution	16,17	royal households	newspaper publishers
+CF117	SS0431	Meaning-preserving	34	devour	consume
+CF022	SS0432	Deletion	82	not	
+CF060	SS0432	Deletion	61,62	but unlikely	
+CF062	SS0432	Reversal	64	divorce	merge
+CF090	SS0432	Meaning-preserving	110	academic	educational
+CF179	SS0432	Scope alteration	14	most	all
+CF002	SS0440	Deletion	25	extremely	
+CF017	SS0440	Misattribution	61	librarians	teachers alone
+CF019	SS0440	Reversal	39	tremendous	negligible
+CF165	SS0440	Meaning-preserving	75	validate	verify
+CF170	SS0440	Scope alteration	5,6,7	one at most	at least
+CF063	SS0454	Reversal	94,95,96,97	a different skill from	the same skill as
+CF081	SS0454	Deletion	48	n't	
+CF100	SS0454	Deletion	25	alas	
+CF185	SS0454	Meaning-preserving	106	efficiently	effectively
+CF195	SS0454	Scope alteration	192	daily	once a month
+CF040	SS0455	Deletion	63	only	
+CF067	SS0455	Scope alteration	26	after	during
+CF141	SS0455	Reversal	2	not	so
+CF157	SS0455	Meaning-preserving	18,19	classroom experience	experience in the classroom
+CF174	SS0455	Deletion	24	not	
+CF032	SS0456	Deletion	125	widely	
+CF093	SS0456	Reversal	111	lower	higher
+CF130	SS0456	Reversal	148	more	less
+CF144	SS0456	Meaning-preserving	35	plant	plant-based
+CF171	SS0456	Scope alteration	19	all	some
+CF045	SS0461	Deletion	15	shrewdly	
+CF052	SS0461	Deletion	7	not	
+CF129	SS0461	Reversal	38,39	remains in	leaves
+CF139	SS0461	Meaning-preserving	24	better	more favorable
+CF190	SS0461	Misattribution	13,14	Papandreou has	Europe's creditors have
+CF049	SS0479	Scope alteration	29,30,31,32,33,34	the first car and the first	every car and every
+CF051	SS0479	Meaning-preserving	48,49	a chance	an opportunity
+CF073	SS0479	Reversal	41	have	must refuse
+CF145	SS0479	Deletion	56	scary	
+CF150	SS0479	Deletion	64	lovely	
+CF026	SS0488	Misattribution	30,31,32	an editorial board	ordinary users
+CF061	SS0488	Reversal	27	ZERO	FULL
+CF128	SS0488	Meaning-preserving	14,15,16,17	posing as real journalist	pretending to be real journalists
+CF140	SS0488	Deletion	10	faceless	
+CF198	SS0488	Scope alteration	60	only	also
+CF103	SS0491	Scope alteration	51,52,53,54,55	competitors who use illegal labor	all competitors
+CF136	SS0491	Reversal	47	less	more
+CF152	SS0491	Deletion	0	Finally	
+CF153	SS0491	Meaning-preserving	20	perverse	counterproductive
+CF180	SS0491	Deletion	26	not	
+CF020	SS0513	Scope alteration	111	none	all
+CF044	SS0513	Meaning-preserving	46	treasures	gems
+CF072	SS0513	Deletion	8	eventually	
+CF138	SS0513	Reversal	18,19,20	through the generosity	despite the opposition
+CF186	SS0513	Reversal	48,49,50	an international destination	a place of no international interest

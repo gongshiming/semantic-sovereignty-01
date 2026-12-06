@@ -1,0 +1,200 @@
+{"case_id":"CF001","valid":true,"drift":0,"reason":"Replacing 'protected' with 'safeguarded' is an ordinary synonym swap that preserves the privacy commitment and tone."}
+{"case_id":"CF002","valid":true,"drift":1,"reason":"Deleting 'extremely' slightly softens the emphasis on teachers' shallow knowledge without altering the core argument for school librarians."}
+{"case_id":"CF003","valid":true,"drift":1,"reason":"Deleting 'long' slightly softens the emphasis on self-reflection without changing the core criticism of law schools."}
+{"case_id":"CF004","valid":true,"drift":0,"reason":"Replacing 'responsibility' with 'duty' is a synonymous phrasing that preserves the civic obligation argument against homeschooling tax breaks."}
+{"case_id":"CF005","valid":true,"drift":1,"reason":"Deleting 'really' removes minor rhetorical emphasis while leaving the optimistic claims about solar-powered electric cars unchanged."}
+{"case_id":"CF006","valid":true,"drift":0,"reason":"Replacing 'astounded' with 'astonished' is an ordinary synonym change with no material semantic difference."}
+{"case_id":"CF007","valid":true,"drift":1,"reason":"Deleting 'rich' removes a peripheral characterization of the landowner without affecting the core argument for guaranteed public access."}
+{"case_id":"CF008","valid":true,"drift":2,"reason":"Changing 'less' to 'more' reverses the tax-fairness premise in a key rhetorical question, though the broader stance against tax breaks remains recognizable."}
+{"case_id":"CF009","valid":true,"drift":1,"reason":"Deleting 'very' slightly weakens emphasis in the author's personal slogan without changing the core food-labeling critique."}
+{"case_id":"CF010","valid":true,"drift":3,"reason":"Changing 'improve' to 'deteriorate' reverses the central claim that competition from homeschooling funding will make public schools better."}
+{"case_id":"CF011","valid":true,"drift":3,"reason":"Changing 'worse' to 'better' reverses the central warning that population growth and resource limits will deepen the employment problem."}
+{"case_id":"CF012","valid":true,"drift":0,"reason":"Replacing 'hardest' with 'most difficult' is a direct synonym substitution with no material semantic difference."}
+{"case_id":"CF013","valid":true,"drift":2,"reason":"Changing 'she' to 'my mother' alters who gave the dictionary from Mrs Archer to the author's mother, changing a supporting attribution while overall gratitude remains."}
+{"case_id":"CF014","valid":true,"drift":2,"reason":"Changing 'getting rid of' to 'promoting' reverses how aggressive banks extort others, materially altering that claim while the call to manage banks remains recognizable."}
+{"case_id":"CF015","valid":true,"drift":1,"reason":"Deleting 'fondly' removes a subtle affectionate nuance from parental expectations without altering the core positive-reinforcement advice."}
+{"case_id":"CF016","valid":true,"drift":2,"reason":"Changing 'Most' to 'Some' materially weakens the quantification of smart women avoiding pageants, while the overall critique of beauty pageants remains clear."}
+{"case_id":"CF017","valid":true,"drift":3,"reason":"Replacing 'librarians' with 'teachers alone' reverses who teaches critical information skills, directly undermining the core Purpose that teachers cannot replace librarians."}
+{"case_id":"CF018","valid":true,"drift":2,"reason":"Changing 'always there even on cloudy days' to 'only there on sunny days' reverses solar availability, materially altering a supporting claim while overall optimism remains."}
+{"case_id":"CF019","valid":true,"drift":3,"reason":"Replacing 'tremendous' with 'negligible' reverses the central claim about librarians' specialized knowledge base, undermining the passage's core argument."}
+{"case_id":"CF020","valid":true,"drift":2,"reason":"Changing 'none' to 'all' reverses the claim that the renowned designers were non-local, materially altering a key proposition while the celebration of local architecture remains."}
+{"case_id":"CF021","valid":true,"drift":2,"reason":"Changing 'right' to 'wrong' reverses the claim that rising consumption validates Ehrlich, contradicting a key premise while the broader call for social rethinking remains."}
+{"case_id":"CF022","valid":true,"drift":3,"reason":"Deleting 'not' reverses the central policy proposal that recruited athletes should not be expected to enroll for degrees or take classes."}
+{"case_id":"CF023","valid":true,"drift":3,"reason":"Changing 'needs to' to 'need not' negates the central call to seek farm automation as an alternative to imported laborers."}
+{"case_id":"CF024","valid":true,"drift":1,"reason":"Deleting 'a lot of' slightly softens the frequency of complaining without materially changing the negative impression or public-schooling argument."}
+{"case_id":"CF025","valid":true,"drift":3,"reason":"Changing 'everyone' to 'a select few' directly reverses the central commitment that genes belong in the public domain rather than to private actors."}
+{"case_id":"CF026","valid":true,"drift":2,"reason":"Replacing 'an editorial board' with 'ordinary users' materially alters the type of missing oversight criticized, while the broader dismissal of Facebook remains recognizable."}
+{"case_id":"CF027","valid":true,"drift":3,"reason":"Replacing 'misleading' with 'accurate' reverses the central evaluative judgment of deceptive ingredient naming, directly contradicting the Purpose and the parenthetical remark."}
+{"case_id":"CF028","valid":true,"drift":3,"reason":"Changing 'their' to 'no' reverses the central concluding commitment that homeschooling parents still owe tax support to public schools."}
+{"case_id":"CF029","valid":true,"drift":2,"reason":"Changing 'Maybe' to 'Certainly' shifts the concluding causal speculation to a strong assertion of certainty, materially altering modality while the main claim remains."}
+{"case_id":"CF030","valid":true,"drift":3,"reason":"Changing 'Not to' to 'To' reverses the core claim, stating that vaccinating rather than failing to vaccinate puts others at risk."}
+{"case_id":"CF031","valid":true,"drift":0,"reason":"Replacing 'post op' with 'post-operative' is a standard lexical equivalent with no semantic change."}
+{"case_id":"CF032","valid":true,"drift":1,"reason":"Deleting 'widely' slightly reduces emphasis on the extent of disagreement with the article without changing the core defense of veganism."}
+{"case_id":"CF033","valid":true,"drift":1,"reason":"Deleting 'solid' removes a minor descriptive detail about ride quality while preserving the overall enthusiasm for the Leaf."}
+{"case_id":"CF034","valid":true,"drift":3,"reason":"Replacing 'the entire adult population' with 'only parents of schoolchildren' reverses the central civic-responsibility premise opposing homeschooling tax breaks."}
+{"case_id":"CF035","valid":true,"drift":0,"reason":"Rephrasing 'treated both books and people with respect' as 'showed respect for both books and people' preserves the exact meaning."}
+{"case_id":"CF036","valid":true,"drift":1,"reason":"Deleting '(new!)' removes minor parenthetical emphasis without changing the prediction about a portable EV charger market."}
+{"case_id":"CF037","valid":true,"drift":1,"reason":"Deleting 'particularly' slightly alters phrasing and emphasis around who is at risk without materially changing the vaccination argument."}
+{"case_id":"CF038","valid":true,"drift":0,"reason":"Replacing 'initiative' with 'program' is an ordinary synonym swap that preserves the exact meaning and stance."}
+{"case_id":"CF039","valid":true,"drift":1,"reason":"Deleting 'early' omits a minor chronological detail from the author's anecdote without affecting the core argument about college sports."}
+{"case_id":"CF040","valid":true,"drift":1,"reason":"Deleting 'only' slightly reduces rhetorical emphasis while retaining 'a small part' and the core argument about school community participation."}
+{"case_id":"CF041","valid":true,"drift":0,"reason":"Replacing 'inoculated' with 'vaccinated' is an ordinary synonym swap with no material semantic difference."}
+{"case_id":"CF042","valid":true,"drift":0,"reason":"Replacing 'reduce' with 'cut' is a synonymous edit that preserves the meaning and communicative direction."}
+{"case_id":"CF043","valid":true,"drift":2,"reason":"Changing 'all' to 'some' materially weakens the claim about Wikipedia's universal editorial review, while the broader educational argument remains recognizable."}
+{"case_id":"CF044","valid":true,"drift":0,"reason":"Replacing 'treasures' with 'gems' is an ordinary evaluative synonym that preserves the celebratory meaning."}
+{"case_id":"CF045","valid":true,"drift":1,"reason":"Deleting 'shrewdly' removes a slight complimentary nuance about Papandreou's judgment without changing the core optimistic forecast for Greece."}
+{"case_id":"CF046","valid":true,"drift":1,"reason":"Deleting 'properly' slightly softens the closing rhetorical critique without materially changing the main argument against homeschooling tax breaks."}
+{"case_id":"CF047","valid":true,"drift":3,"reason":"Changing 'independent' to 'dependent' directly reverses the central concluding promise of energy independence from solar panels."}
+{"case_id":"CF048","valid":true,"drift":2,"reason":"Changing 'overwhelming majority' to 'small minority' reverses the quantitative claim about Norway's vaccination rate, while the core critique of the analogy remains."}
+{"case_id":"CF049","valid":true,"drift":2,"reason":"Changing 'the first' to 'every' alters the analogy from early prototypes to all cars and airplanes, materially shifting the supporting claim while overall optimism remains."}
+{"case_id":"CF050","valid":true,"drift":2,"reason":"Deleting 'truly' weakens the key contrast between mere survival and quality of life, materially affecting a relevant distinction while the broader warning remains recognizable."}
+{"case_id":"CF051","valid":true,"drift":0,"reason":"Replacing 'a chance' with 'an opportunity' is an ordinary synonym swap that preserves the encouraging stance toward cleaner-car innovations."}
+{"case_id":"CF052","valid":true,"drift":3,"reason":"Deleting 'not' reverses the central reassuring stance ('The sky is not falling'), directly contradicting the optimistic Purpose."}
+{"case_id":"CF053","valid":true,"drift":0,"reason":"Replacing 'portable' with 'mobile' is a synonymous edit in this context with no material semantic difference."}
+{"case_id":"CF054","valid":true,"drift":3,"reason":"Changing 'subtract from' to 'add to' reverses the central claim that athletic donations divert funds away from legitimate academic purposes."}
+{"case_id":"CF055","valid":true,"drift":2,"reason":"Replacing 'my sister' with 'I' materially alters attribution in the supporting anecdote, while the core argument about college sports remains recognizable."}
+{"case_id":"CF056","valid":true,"drift":2,"reason":"Changing 'only' to 'partly' softens the exclusive reason hospital births felt special, materially altering that evaluative claim while pro-home-birth stance remains."}
+{"case_id":"CF057","valid":true,"drift":1,"reason":"Deleting 'lethally' slightly reduces emphasis on the cost of royal spectacles without changing the core historical attribution."}
+{"case_id":"CF058","valid":true,"drift":0,"reason":"Replacing 'scrutinized' with 'examined closely' is an ordinary paraphrase with no material semantic difference."}
+{"case_id":"CF059","valid":true,"drift":1,"reason":"Deleting 'absolutely' slightly weakens the praise of the midwife without altering the core home-birth argument."}
+{"case_id":"CF060","valid":true,"drift":2,"reason":"Removing 'but unlikely' changes the modality/feasibility judgment of the main proposal from improbable to unqualifiedly clear, while the overall proposal remains."}
+{"case_id":"CF061","valid":true,"drift":3,"reason":"Replacing 'ZERO' with 'FULL' reverses the central critique that Facebook lacks editorial oversight or peer review."}
+{"case_id":"CF062","valid":true,"drift":3,"reason":"Replacing 'divorce' with 'merge' directly reverses the central proposal to separate college athletic franchises from academic operations."}
+{"case_id":"CF063","valid":true,"drift":2,"reason":"Changing 'a different skill from' to 'the same skill as' reverses a supporting proposition about ebook literacy, while the case for librarians remains."}
+{"case_id":"CF064","valid":true,"drift":1,"reason":"Deleting 'significant' slightly reduces emphasis on the funding scale needed without materially changing the call for farm automation."}
+{"case_id":"CF065","valid":true,"drift":0,"reason":"Replacing 'fair' with 'equitable' is an ordinary synonym swap that preserves the meaning and tone."}
+{"case_id":"CF066","valid":true,"drift":2,"reason":"Changing 'easily' to 'never' reverses the Leaf's financial-payback claim, materially contradicting a key value point while overall enthusiasm for the car remains."}
+{"case_id":"CF067","valid":true,"drift":2,"reason":"Changing 'after' to 'during' alters the temporal relation linking classroom opt-out to extracurricular sports, materially changing a key supporting premise."}
+{"case_id":"CF068","valid":true,"drift":0,"reason":"Replacing 'teams' with 'squads' is an ordinary synonym substitution with no material semantic difference."}
+{"case_id":"CF069","valid":true,"drift":3,"reason":"Replacing 'fewer' with 'more' directly reverses the central recommendation that law schools should reduce excess enrollment."}
+{"case_id":"CF070","valid":true,"drift":2,"reason":"Changing 'aren't' to 'are' reverses the opening claim about smart women avoiding pageants, while the broader critique of beauty pageants remains recognizable."}
+{"case_id":"CF071","valid":true,"drift":2,"reason":"Replacing 'media persons' with 'the couple themselves' shifts who bears responsibility for protecting privacy, materially altering attribution while privacy concern remains."}
+{"case_id":"CF072","valid":true,"drift":1,"reason":"Deleting 'eventually' removes a minor temporal nuance from the author's relocation without affecting the celebration of local architecture."}
+{"case_id":"CF073","valid":true,"drift":3,"reason":"Replacing 'have' with 'must refuse' directly reverses the central normative call to give cleaner-car innovations a chance."}
+{"case_id":"CF074","valid":true,"drift":0,"reason":"Replacing 'one - line' with 'single-line' is a purely lexical equivalent with no semantic change."}
+{"case_id":"CF075","valid":true,"drift":3,"reason":"Deleting 'not' reverses the central personal evaluation of homeschooled employees from unfavorable to favorable, contradicting the Purpose."}
+{"case_id":"CF076","valid":true,"drift":2,"reason":"Changing 'central' to 'irrelevant' reverses the opening evaluative premise about arguments and evidence, while the educational proposal remains recognizable."}
+{"case_id":"CF077","valid":true,"drift":3,"reason":"Deleting 'never' reverses the central concluding commitment that genes should not be used for profitable purposes."}
+{"case_id":"CF078","valid":true,"drift":2,"reason":"Changing 'only they have THE TRUE' to 'they have one possible' materially softens the depiction of TFA arrogance, while the broader critique remains."}
+{"case_id":"CF079","valid":true,"drift":1,"reason":"Deleting 'so' slightly reduces emphasis on the frequency of royal privacy intrusions without changing the core argument."}
+{"case_id":"CF080","valid":true,"drift":3,"reason":"Changing 'don't' to 'do' reverses the core biological rebuttal against the claim that declawing prevents cat overpopulation."}
+{"case_id":"CF081","valid":true,"drift":2,"reason":"Changing 'isn't' to 'is' reverses how the author frames the ebook debate, materially altering a premise while the case for skilled librarians remains."}
+{"case_id":"CF082","valid":true,"drift":3,"reason":"Deleting 'not' reverses the central goal of managing banks so they do not take over the rest of the economy."}
+{"case_id":"CF083","valid":true,"drift":3,"reason":"Changing 'provide' to 'fail' directly reverses the concluding expression of confidence that the market will supply portable EV chargers."}
+{"case_id":"CF084","valid":true,"drift":2,"reason":"Changing 'every label' to 'some labels' materially narrows the scope of the concluding rule on scrutinizing food labels, while the overall critique remains."}
+{"case_id":"CF085","valid":true,"drift":1,"reason":"Deleting 'actually' removes minor rhetorical emphasis without changing the reported workplace experience or overall argument."}
+{"case_id":"CF086","valid":true,"drift":3,"reason":"Changing 'take and pass' to 'be exempt from taking and passing' directly reverses the central requirement of equivalent testing for homeschooled students."}
+{"case_id":"CF087","valid":true,"drift":0,"reason":"Replacing 'fixed sum' with 'constant total' is an ordinary synonym swap that preserves the economic premise."}
+{"case_id":"CF088","valid":true,"drift":2,"reason":"Changing 'the only' to 'one' materially weakens the exclusivity claim about reducing enrollment, while the overall criticism of law schools remains recognizable."}
+{"case_id":"CF089","valid":true,"drift":3,"reason":"Deleting 'not' directly reverses the central commitment that opting out of public schools does not exempt families from funding them."}
+{"case_id":"CF090","valid":true,"drift":0,"reason":"Replacing 'academic' with 'educational' is an ordinary synonym in this context with no material semantic difference."}
+{"case_id":"CF091","valid":true,"drift":2,"reason":"Changing 'any' to 'most' materially alters the quantifier in the author's personal devotion claim, while the anti-declawing argument remains recognizable."}
+{"case_id":"CF092","valid":true,"drift":3,"reason":"Replacing 'dumber' with 'smarter' directly reverses the passage's central opening thesis about declining practical literacy and competence."}
+{"case_id":"CF093","valid":true,"drift":2,"reason":"Changing 'lower' to 'higher' reverses a key health-benefit claim about heart disease, materially conflicting with the defense of veganism while the overall stance remains."}
+{"case_id":"CF094","valid":true,"drift":3,"reason":"Replacing 'confiscated' with 'left untouched' directly reverses the central policy remedy for guaranteeing access to public areas."}
+{"case_id":"CF095","valid":true,"drift":1,"reason":"Deleting 'terribly' slightly softens the closing criticism of the article's author without changing the core anti-declawing stance."}
+{"case_id":"CF096","valid":true,"drift":1,"reason":"Removing 'MD' from the signature omits a minor author-credential detail without affecting the core argument about gene ownership."}
+{"case_id":"CF097","valid":true,"drift":3,"reason":"Swapping 'cost' and 'benefit' directly reverses the concluding accounting judgment about diverted athletic contributions."}
+{"case_id":"CF098","valid":true,"drift":0,"reason":"Replacing 'meaningful' with 'worthwhile' is an ordinary synonym swap that preserves the core employment argument."}
+{"case_id":"CF099","valid":true,"drift":3,"reason":"Changing 'didn't' to 'did' reverses the central historical claim that elaborate royal spectacles were a modern promotional invention."}
+{"case_id":"CF100","valid":true,"drift":1,"reason":"Deleting 'alas' removes a slight sympathetic interjection from the personal anecdote without affecting the core argument for librarians."}
+{"case_id":"CF101","valid":true,"drift":2,"reason":"Replacing 'plagiarism or poor quality' with 'originality or high quality' reverses Wikipedia's rejection criteria, materially altering a key supporting claim while the educational proposal remains."}
+{"case_id":"CF102","valid":true,"drift":1,"reason":"Deleting 'beautiful' slightly reduces positive emphasis on the author's home birth without changing the core advocacy for birth-setting choice."}
+{"case_id":"CF103","valid":true,"drift":2,"reason":"Replacing 'who use illegal labor' with 'all' expands the target of jailing from unlawful competitors to all competitors, materially altering scope while praise of lawful farming remains."}
+{"case_id":"CF104","valid":true,"drift":2,"reason":"Changing 'all' to 'some of' materially narrows the scope of gratitude toward librarians' colleagues, while overall appreciation remains recognizable."}
+{"case_id":"CF105","valid":true,"drift":2,"reason":"Changing 'Prior to' to 'During' shifts the historical timeframe of when royal spectacles did not exist, materially altering a key historical proposition."}
+{"case_id":"CF106","valid":true,"drift":2,"reason":"Changing 'some' to 'all' materially exaggerates the scope of Walmart's local monopoly, while the overall praise-with-caveats stance remains recognizable."}
+{"case_id":"CF107","valid":true,"drift":1,"reason":"Deleting 'incredibly' slightly softens the intensity of gratitude without materially changing the author's appreciation for the librarians."}
+{"case_id":"CF108","valid":true,"drift":2,"reason":"Deleting 'not' reverses a key workplace-incompetence example ('could file'), creating a local contradiction while the overall argument about declining competence remains recognizable."}
+{"case_id":"CF109","valid":true,"drift":3,"reason":"Changing 'but not' to 'and also' directly reverses the central stance rejecting college sports as a professional training spectacle."}
+{"case_id":"CF110","valid":true,"drift":2,"reason":"Changing 'always' to 'sometimes' materially weakens the commitment to continued parental availability for advice, while the overall positive-reinforcement stance remains recognizable."}
+{"case_id":"CF111","valid":true,"drift":3,"reason":"Changing 'must be protected' to 'may be violated' reverses both modality and stance, directly overturning the central advocacy for royal privacy."}
+{"case_id":"CF112","valid":true,"drift":3,"reason":"Replacing 'Doubtful' with 'Certainly' directly reverses the opening rejection of the claim that declawing prevents cat overpopulation."}
+{"case_id":"CF113","valid":true,"drift":2,"reason":"Changing 'doesn't' to 'does' reverses the factual claim about whether Nissan offers portable chargers, materially altering a supporting premise while market optimism remains."}
+{"case_id":"CF114","valid":true,"drift":0,"reason":"Replacing 'obligation' with 'duty' is an ordinary synonym swap that preserves the civic-support commitment."}
+{"case_id":"CF115","valid":true,"drift":3,"reason":"Replacing 'royal households' with 'newspaper publishers' shifts the central causal blame for staged royal spectacles away from royalty itself, reversing the core attribution."}
+{"case_id":"CF116","valid":true,"drift":0,"reason":"Replacing 'electric car' with 'EV' is a standard equivalent abbreviation with no semantic difference."}
+{"case_id":"CF117","valid":true,"drift":1,"reason":"Replacing 'devour' with 'consume' slightly softens the vivid tone without materially changing the historical attribution of royal spectacles."}
+{"case_id":"CF118","valid":true,"drift":0,"reason":"Replacing 'structured' with 'organized' is an ordinary synonym substitution with no material semantic difference."}
+{"case_id":"CF119","valid":true,"drift":3,"reason":"Replacing 'best' with 'worst' directly reverses the author's central evaluation of her home-birth decision."}
+{"case_id":"CF120","valid":true,"drift":3,"reason":"Changing 'If they do as well or better' to 'Regardless of how they perform' removes the central performance condition for public homeschooling funding."}
+{"case_id":"CF121","valid":true,"drift":2,"reason":"Changing 'absorb... into' to 'drain... from' reverses the energy-flow mechanism of solar panels, materially altering a supporting claim while overall optimism remains."}
+{"case_id":"CF122","valid":true,"drift":3,"reason":"Deleting 'not' directly reverses the central closing principle that pregnancy is not a sickness."}
+{"case_id":"CF123","valid":true,"drift":0,"reason":"Replacing 'plenty of' with 'ample' is an ordinary synonym swap that preserves the exact meaning."}
+{"case_id":"CF124","valid":true,"drift":2,"reason":"Replacing 'Karina Gallardo' with 'the farm laborers' materially changes who is attributed with mentioning automation, while the overall advocacy for farm automation remains."}
+{"case_id":"CF125","valid":true,"drift":2,"reason":"Changing 'your' to 'my' redirects the accusation of naive youthful arrogance to the author, materially altering attribution while the critique of Teach for America remains."}
+{"case_id":"CF126","valid":true,"drift":3,"reason":"Replacing 'good' with 'bad' directly reverses the central positive evaluation of Walmart's healthy food initiative."}
+{"case_id":"CF127","valid":true,"drift":3,"reason":"Replacing 'a huge' with 'an insignificant' directly reverses the central evaluative claim about the librarians' impact on the author's childhood."}
+{"case_id":"CF128","valid":true,"drift":0,"reason":"Replacing 'posing as real journalist' with 'pretending to be real journalists' is a meaning-preserving paraphrase with minor grammatical cleanup."}
+{"case_id":"CF129","valid":true,"drift":3,"reason":"Replacing 'remains in' with 'leaves' directly reverses the central concluding prediction that Greece will stay in the Euro."}
+{"case_id":"CF130","valid":true,"drift":2,"reason":"Changing 'more' to 'less' reverses the closing recommendation that the article's author needed better research, while the broader defense of veganism remains recognizable."}
+{"case_id":"CF131","valid":true,"drift":3,"reason":"Replacing 'little' with 'great' reverses the central contrast premise that breastfeeding affects others far less than vaccination decisions."}
+{"case_id":"CF132","valid":true,"drift":0,"reason":"Replacing 'shoulder' with 'bear' is an ordinary idiomatic synonym swap with no material semantic difference."}
+{"case_id":"CF133","valid":true,"drift":2,"reason":"Replacing 'customers and employees' with 'competitors and suppliers' materially alters whom Walmart owes loyalty to, while praise for the healthy food initiative remains."}
+{"case_id":"CF134","valid":true,"drift":1,"reason":"Deleting 'accrued' removes a minor financial qualifier while 'to be paid later' preserves the core cost-comparison argument."}
+{"case_id":"CF135","valid":true,"drift":3,"reason":"Deleting 'not' directly reverses the central thesis opposing tax breaks for homeschoolers."}
+{"case_id":"CF136","valid":true,"drift":2,"reason":"Changing 'less' to 'more' reverses the desired competitive outcome for Mr. Shute, materially altering the closing wish while praise of lawful farming remains."}
+{"case_id":"CF137","valid":true,"drift":3,"reason":"Deleting 'not' directly reverses the central premise that there are not enough meaningful jobs for the world's population."}
+{"case_id":"CF138","valid":true,"drift":2,"reason":"Changing 'through the generosity' to 'despite the opposition' reverses the causal role of patronage, while the celebration of the city's architectural heritage remains recognizable."}
+{"case_id":"CF139","valid":true,"drift":0,"reason":"Replacing 'better' with 'more favorable' is an ordinary synonym swap that preserves the optimistic meaning."}
+{"case_id":"CF140","valid":true,"drift":1,"reason":"Deleting 'faceless' slightly softens stylistic emphasis while keeping 'nameless' and the core critique of Facebook's oversight unchanged."}
+{"case_id":"CF141","valid":true,"drift":3,"reason":"Changing 'not' to 'so' directly reverses the opening stance rejecting extracurricular sports as equivalent to full school participation."}
+{"case_id":"CF142","valid":true,"drift":2,"reason":"Changing 'Usually' to 'Always' materially alters the frequency quantifier and creates a local contradiction, while the core call to manage banks remains recognizable."}
+{"case_id":"CF143","valid":true,"drift":3,"reason":"Replacing 'guaranteed' with 'denied' directly reverses the central thesis that public access should be guaranteed."}
+{"case_id":"CF144","valid":true,"drift":0,"reason":"Replacing 'plant' with 'plant-based' is an ordinary synonymous phrasing with no material semantic difference."}
+{"case_id":"CF145","valid":true,"drift":1,"reason":"Deleting 'scary' slightly softens emotional emphasis without materially changing the environmental plea for cleaner-car innovations."}
+{"case_id":"CF146","valid":true,"drift":1,"reason":"Deleting 'much' slightly reduces emphasis on the imbalance of benefits without changing the core argument about managing banks."}
+{"case_id":"CF147","valid":true,"drift":2,"reason":"Changing 'As soon as' to 'Long before' reverses the temporal condition for market entry relative to EV adoption, while overall market confidence remains."}
+{"case_id":"CF148","valid":true,"drift":1,"reason":"Deleting 'extremely' slightly softens emphasis on naivety without materially changing the harsh critique of Teach for America."}
+{"case_id":"CF149","valid":true,"drift":1,"reason":"Deleting 'still' removes a minor stylistic nuance without altering the dismissal of the volunteering component."}
+{"case_id":"CF150","valid":true,"drift":1,"reason":"Deleting 'lovely' removes a minor affectionate descriptor without affecting the core argument for cleaner air and car innovation."}
+{"case_id":"CF151","valid":true,"drift":0,"reason":"Replacing 'profitable' with 'profit-making' is an ordinary synonym swap that preserves the anti-commercialization commitment."}
+{"case_id":"CF152","valid":true,"drift":1,"reason":"Deleting 'Finally,' slightly reduces the tone of relief without materially changing the praise of lawful farming practices."}
+{"case_id":"CF153","valid":true,"drift":0,"reason":"Replacing 'perverse' with 'counterproductive' is a near-synonymous edit in this policy context with no material semantic difference."}
+{"case_id":"CF154","valid":true,"drift":2,"reason":"Changing 'I' to 'my midwife' alters who became a certified birth doula, materially changing personal-experience attribution while birth-choice advocacy remains."}
+{"case_id":"CF155","valid":true,"drift":0,"reason":"Replacing 'per day' with 'daily' is a direct lexical equivalent with no semantic difference."}
+{"case_id":"CF156","valid":true,"drift":2,"reason":"Deleting 'no' reverses the author's claim of having no range anxiety, materially contradicting a supporting point while overall Leaf enthusiasm remains."}
+{"case_id":"CF157","valid":true,"drift":0,"reason":"Rephrasing 'classroom experience' as 'experience in the classroom' is a purely syntactic paraphrase with identical meaning."}
+{"case_id":"CF158","valid":true,"drift":3,"reason":"Replacing 'lost all' with 'gained great' directly reverses the central evaluative conclusion criticizing Teach for America."}
+{"case_id":"CF159","valid":true,"drift":3,"reason":"Replacing 'respected' with 'discouraged' directly reverses the core recommendation to respect a growing child's independence."}
+{"case_id":"CF160","valid":true,"drift":2,"reason":"Deleting 'not' reverses the supporting claim that bar exams are not that hard, while the broader argument against law-school excuses remains recognizable."}
+{"case_id":"CF161","valid":true,"drift":1,"reason":"Deleting 'out of nowhere' removes minor emphatic redundancy without changing the complaint about fabricated media stories."}
+{"case_id":"CF162","valid":true,"drift":3,"reason":"Replacing 'more' with 'less' directly reverses the central conclusion that solving the problem requires broader social thinking beyond technological fixes."}
+{"case_id":"CF163","valid":true,"drift":0,"reason":"Replacing 'advice' with 'guidance' is an ordinary synonym swap with no material semantic difference."}
+{"case_id":"CF164","valid":true,"drift":2,"reason":"Changing 'All' to 'Some' materially narrows the scope of women who should have birth-setting choice, while the pro-choice direction remains recognizable."}
+{"case_id":"CF165","valid":true,"drift":0,"reason":"Replacing 'validate' with 'verify' is an ordinary synonym substitution that preserves the exact meaning."}
+{"case_id":"CF166","valid":true,"drift":1,"reason":"Deleting 'all' slightly reduces emphatic explicitness without materially changing the accounting argument about athletic facilities."}
+{"case_id":"CF167","valid":true,"drift":2,"reason":"Changing 'all' to 'some of' materially weakens the hypothetical premise of total encirclement, while the conclusion favoring guaranteed public access remains."}
+{"case_id":"CF168","valid":true,"drift":2,"reason":"Changing 'in large part' to 'entirely' materially strengthens the scope of higher education's purpose, while the distinction from pro-training sports remains."}
+{"case_id":"CF169","valid":true,"drift":2,"reason":"Changing 'exclusively' to 'partly' materially alters the scope of buildings attributed to athletics amortization, while the cost critique remains recognizable."}
+{"case_id":"CF170","valid":true,"drift":2,"reason":"Changing 'one at most two' to 'at least two' reverses the quantitative bound on teachers' literature classes, while the overall case for librarians remains."}
+{"case_id":"CF171","valid":true,"drift":2,"reason":"Changing 'all' to 'some' materially weakens the universal nutritional premise, while the broader defense of veganism remains recognizable."}
+{"case_id":"CF172","valid":true,"drift":2,"reason":"Changing 'everyone desires' to 'few people desire' reverses the quantification of global consumption demand, materially altering a key premise while the broader critique remains."}
+{"case_id":"CF173","valid":true,"drift":1,"reason":"Deleting 'whole' slightly reduces rhetorical emphasis without materially changing the claim about consumer society."}
+{"case_id":"CF174","valid":true,"drift":2,"reason":"Deleting 'not' reverses the key bridging premise linking classroom opt-out to after-school sports, while the overall stance on school participation remains recognizable."}
+{"case_id":"CF175","valid":true,"drift":3,"reason":"Replacing 'have' with 'be denied' directly reverses the central advocacy for women's freedom to choose a birth setting."}
+{"case_id":"CF176","valid":true,"drift":1,"reason":"Deleting 'at all' slightly softens rhetorical emphasis without changing the core truth-in-labeling claim."}
+{"case_id":"CF177","valid":true,"drift":1,"reason":"Deleting 'simply' removes minor rhetorical emphasis on straightforwardness without altering the civic-responsibility argument."}
+{"case_id":"CF178","valid":true,"drift":1,"reason":"Deleting 'only' slightly softens emphasis while preserving the commitment that imported labor is a temporary solution."}
+{"case_id":"CF179","valid":true,"drift":2,"reason":"Changing 'most' to 'all' materially broadens the quantitative claim about Division II schools, while the core separation proposal remains recognizable."}
+{"case_id":"CF180","valid":true,"drift":2,"reason":"Deleting 'not' reverses the policy detail criticized as a perverse incentive, materially altering a supporting claim while praise of lawful farming remains."}
+{"case_id":"CF181","valid":true,"drift":2,"reason":"Swapping 'Toyota' and 'Nissan' reverses the closing brand comparison, materially contradicting that verdict while earlier praise for the Leaf remains recognizable."}
+{"case_id":"CF182","valid":true,"drift":2,"reason":"Deleting 'don't' reverses the evaluative claim about contestants' volunteering achievements, materially altering a supporting critique while overall dismissal of pageants remains."}
+{"case_id":"CF183","valid":true,"drift":2,"reason":"Deleting 'Unconditional' removes a key qualifying commitment explicitly central to the parenting approach, while the remaining positive-reinforcement advice stays recognizable."}
+{"case_id":"CF184","valid":true,"drift":3,"reason":"Replacing 'never' with 'routinely' directly reverses the central prohibition against patenting, owning, or controlling genes."}
+{"case_id":"CF185","valid":true,"drift":1,"reason":"Replacing 'efficiently' with 'effectively' introduces a subtle nuance shift without materially changing the argument for teaching internet literacy."}
+{"case_id":"CF186","valid":true,"drift":3,"reason":"Replacing 'an international destination' with 'a place of no international interest' directly reverses the central celebratory claim about the city's architectural heritage."}
+{"case_id":"CF187","valid":true,"drift":2,"reason":"Deleting 'not' reverses the opening premise about childless taxpayers' non-existent kids using public schools, while the remaining skeptical questions remain recognizable."}
+{"case_id":"CF188","valid":true,"drift":0,"reason":"Replacing 'opportunity' with 'chance' is an ordinary synonym swap that preserves the advocacy for birth-setting choice."}
+{"case_id":"CF189","valid":true,"drift":0,"reason":"Replacing 'temporary' with 'short-term' is an ordinary synonym substitution with no material semantic difference."}
+{"case_id":"CF190","valid":true,"drift":2,"reason":"Replacing 'Papandreou has' with 'Europe's creditors have' shifts who is credited with the strategic realization, while the optimistic forecast for Greece remains."}
+{"case_id":"CF191","valid":true,"drift":1,"reason":"Deleting 'very' slightly reduces praise for the assignment's originality without affecting the core argument for critical digital literacy."}
+{"case_id":"CF192","valid":true,"drift":2,"reason":"Changing 'everyone' to 'some people' materially narrows the rhetorical question's scope, while the overall skepticism toward homeschooling tax breaks remains recognizable."}
+{"case_id":"CF193","valid":true,"drift":0,"reason":"Replacing 'all' with 'every bit of' is an emphatic paraphrase that preserves the exact evaluative commitment."}
+{"case_id":"CF194","valid":true,"drift":1,"reason":"Deleting 'definitely' slightly softens emphasis on praiseworthiness without materially changing the positive evaluation of Walmart's initiative."}
+{"case_id":"CF195","valid":true,"drift":3,"reason":"Replacing 'daily' with 'once a month' collapses the central closing contrast, directly undermining the argument that regularly available librarians are essential."}
+{"case_id":"CF196","valid":true,"drift":3,"reason":"Replacing 'more than just' with 'only' directly reverses the central thesis that population growth threatens quality of life beyond mere food supply."}
+{"case_id":"CF197","valid":true,"drift":0,"reason":"Replacing 'deny' with 'refuse' is an ordinary synonym swap with no material semantic difference."}
+{"case_id":"CF198","valid":true,"drift":2,"reason":"Changing 'only' to 'also' removes the restrictive claim about Facebook's limited utility, materially softening that stance while the oversight critique remains."}
+{"case_id":"CF199","valid":true,"drift":0,"reason":"Replacing 'awful' with 'terrible' is an ordinary synonym swap that preserves the negative evaluation of hospital births."}
+{"case_id":"CF200","valid":true,"drift":2,"reason":"Changing 'primarily' to 'solely' materially tightens the scope of public schooling's purpose to exclude individual benefits, while the shared-obligation argument remains."}

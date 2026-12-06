@@ -1,0 +1,240 @@
+SS0015|Argue that population growth threatens meaningful employment and quality of life, not merely survival or food supply.
+Deletion|truly live|live
+Deletion|not enough meaningful jobs|enough meaningful jobs
+Reversal|get worse over time|get better over time
+Scope alteration|more than just numbers|only numbers
+Meaning-preserving|meaningful jobs|worthwhile jobs
+SS0018|Express concern about intrusive media coverage of the royal couple and advocate protecting their privacy.
+Deletion|so many cases|many cases
+Reversal|privacy must be protected|privacy may be violated
+Deletion|fabricate stories out of nowhere|fabricate stories
+Misattribution|by media persons|by the couple themselves
+Meaning-preserving|privacy must be protected|privacy must be safeguarded
+SS0019|Advocate farm automation as a long-term alternative to importing farm laborers.
+Deletion|significant amount of money|amount of money
+Scope alteration|only be considered a temporary solution|be considered a temporary solution
+Reversal|An alternative needs to be sought|An alternative need not be sought
+Misattribution|Only Karina Gallardo mentioned automation|Only the farm laborers mentioned automation
+Meaning-preserving|a temporary solution|a short-term solution
+SS0025|Explain why banks require management to prevent both self-destructive financial bubbles and dominance over the wider economy.
+Deletion|much more beneficial|more beneficial
+Deletion|do not take over the rest|do take over the rest
+Reversal|getting rid of fair competition|promoting fair competition
+Scope alteration|Usually this is good|Always this is good
+Meaning-preserving|fair competition|equitable competition
+SS0053|Argue that access to public areas should be guaranteed even when privately owned land blocks it.
+Deletion|rich curmudgeon|curmudgeon
+Reversal|Access should be guaranteed|Access should be denied
+Scope alteration|all the land around|some of the land around
+Reversal|it should be confiscated|it should be left untouched
+Meaning-preserving|deny access|refuse access
+SS0061|Use personal childbirth experiences to support maternal control and a non-pathologizing approach to childbirth.
+Deletion|absolutely wonderful midwife|wonderful midwife
+Deletion|Pregnancy is not a sickness|Pregnancy is a sickness
+Reversal|the best decision|the worst decision
+Scope alteration|only because it was the moment|partly because it was the moment
+Meaning-preserving|awful experiences|terrible experiences
+SS0090|Critique self-promotion in food-label advocacy and argue for truthful ingredient descriptions and careful label reading.
+Deletion|very careful|careful
+Deletion|no lemon at all|no lemon
+Reversal|That is simply misleading|That is simply accurate
+Scope alteration|every label must be scrutinized|some labels must be scrutinized
+Meaning-preserving|scrutinized|examined closely
+SS0091|Argue that law schools should address excess enrollment and student quality rather than blame bar examinations.
+Deletion|a long look in the mirror|a look in the mirror
+Deletion|bar exams are not that hard|bar exams are that hard
+Reversal|take fewer of them|take more of them
+Scope alteration|really the only solution|really one solution
+Meaning-preserving|hardest bar exams|most difficult bar exams
+SS0113|Distinguish education's learning mission from college sports that function as professional training grounds.
+Deletion|early 60 's|60 's
+Reversal|but not the spectacle|and also the spectacle
+Scope alteration|in large part|entirely
+Misattribution|my sister was photographed|I was photographed
+Meaning-preserving|professional teams|professional squads
+SS0136|Recommend unconditional parental love, respect for growing independence, and continued availability of advice.
+Deletion|fondly expecting|expecting
+Reversal|this should be respected|this should be discouraged
+Scope alteration|always there if|sometimes there if
+Deletion|Unconditional love combined|Love combined
+Meaning-preserving|needs advice|needs guidance
+SS0138|Predict a market for portable EV chargers once adoption grows and express confidence that suppliers will respond.
+Deletion|supply a ( new ! ) market|supply a market
+Deletion|Nissan does n't offer|Nissan does offer
+Reversal|the market will provide|the market will fail
+Scope alteration|As soon as there is a critical level|Long before there is a critical level
+Meaning-preserving|portable EV chargers|mobile EV chargers
+SS0157|Use personal midwifery and doula experience to advocate women's freedom to choose a birth setting.
+Deletion|beautiful home birth|home birth
+Misattribution|I became a certified birth doula|my midwife became a certified birth doula
+Scope alteration|All women should|Some women should
+Reversal|should have the opportunity|should be denied the opportunity
+Meaning-preserving|the opportunity to choose|the chance to choose
+SS0166|Reject the claim that declawing controls cat overpopulation and criticize the procedure from professional and personal experience.
+Deletion|terribly misinformed|misinformed
+Reversal|Doubtful|Certainly
+Deletion|cats do n't reproduce via claws|cats do reproduce via claws
+Scope alteration|any of my fur babies|most of my fur babies
+Meaning-preserving|post op declaw|post-operative declaw
+SS0178|Explain why the Leaf's range, energy efficiency and driving experience make it an attractive purchase compared with other cars.
+Deletion|solid ride and silence|ride and silence
+Deletion|no range anxiety concerns|range anxiety concerns
+Reversal|will easily pay for itself|will never pay for itself
+Misattribution|Toyota step aside , Nissan just leaped frogged you|Nissan step aside , Toyota just leaped frogged you
+Meaning-preserving|plenty of range|ample range
+SS0236|Express optimism about solar-powered electric cars and the possibility of converting an existing car.
+Deletion|really common sense|common sense
+Reversal|will absorb the energy into batteries|will drain the energy from batteries
+Scope alteration|always there even on cloudy days|only there on sunny days
+Reversal|will forever make us independent|will forever make us dependent
+Meaning-preserving|electric car . Could|EV . Could
+SS0259|Advocate equivalent testing and conditional public funding for homeschooled students, arguing that competition can improve public schools.
+Deletion|accrued benefits to be paid later|benefits to be paid later
+Reversal|should take and pass|should be exempt from taking and passing
+Scope alteration|If they do as well or better|Regardless of how they perform
+Reversal|force the public schools to improve|force the public schools to deteriorate
+Meaning-preserving|the same per day payment|the same daily payment
+SS0274|Contrast breastfeeding choice with vaccination decisions that affect other people, rejecting the author's analogy.
+Deletion|particularly other children|other children
+Deletion|Not to vaccinate|To vaccinate
+Reversal|of little consequence to others|of great consequence to others
+Scope alteration|overwhelming majority|small minority
+Meaning-preserving|inoculated|vaccinated
+SS0277|Question the profitability of college athletics by accounting for indirect costs and diverted academic donations.
+Deletion|all athletic venues|athletic venues
+Scope alteration|occupied exclusively by|occupied partly by
+Reversal|contributions subtract from contributions|contributions add to contributions
+Reversal|a cost , not a benefit|a benefit , not a cost
+Meaning-preserving|relatively fixed sum|relatively constant total
+SS0283|Challenge homeschooling tax breaks through questions about equal tax obligations, public education and shared priorities.
+Deletion|matters properly anymore|matters anymore
+Deletion|do not use the public school system|do use the public school system
+Scope alteration|with everyone educating their own kids|with some people educating their own kids
+Reversal|less than my fair share|more than my fair share
+Meaning-preserving|shoulder the burden|bear the burden
+SS0304|Criticize the article's claims to expertise and the perceived entitlement of Teach for America participants.
+Deletion|extremely naive|naive
+Reversal|I have lost all respect|I have gained great respect
+Scope alteration|only they have THE TRUE answer|they have one possible answer
+Misattribution|your youthful arrogance|my youthful arrogance
+Meaning-preserving|lost all respect|lost every bit of respect
+SS0308|Praise Walmart's healthy food initiative while acknowledging its past harms and obligations to customers and employees.
+Deletion|definitely deserves praise|deserves praise
+Reversal|doing a good thing|doing a bad thing
+Scope alteration|in some situations|in all situations
+Misattribution|owes its customers and employees|owes its competitors and suppliers
+Meaning-preserving|healthy food initiative|healthy food program
+SS0311|Argue that rising consumption complicates population and environmental problems and that solutions require broader social thinking.
+Deletion|whole way of life|way of life
+Reversal|Now Erhlich is right|Now Erhlich is wrong
+Scope alteration|everyone desires a higher standard|few people desire a higher standard
+Reversal|there is more to the challenge than|there is less to the challenge than
+Meaning-preserving|reduce consumption|cut consumption
+SS0334|Express gratitude to librarians who shaped the author's childhood and acknowledge their professional contribution.
+Deletion|incredibly grateful|grateful
+Misattribution|the dictionary she gave me|the dictionary my mother gave me
+Scope alteration|to all their colleagues|to some of their colleagues
+Reversal|were both a huge part|were both an insignificant part
+Meaning-preserving|treated both books and people with respect|showed respect for both books and people
+SS0336|Report a negative personal impression of homeschooled employees and argue that public schooling remains a shared social obligation.
+Deletion|a lot of time complaining|time complaining
+Deletion|my impression is not favorable|my impression is favorable
+Scope alteration|primarily as a benefit to society|solely as a benefit to society
+Reversal|have their obligation to support|have no obligation to support
+Meaning-preserving|their obligation to support|their duty to support
+SS0355|Criticize beauty pageants for their broader harms despite limited benefits and superficial displays of achievement.
+Deletion|still a bit silly|a bit silly
+Deletion|are n't competing|are competing
+Scope alteration|Most of the smartest women|Some of the smartest women
+Reversal|these women do n't achieve much more|these women achieve much more
+Meaning-preserving|a one - line question|a single-line question
+SS0366|Argue that genes should remain in the public domain and not be privately owned or exploited for profit.
+Deletion|Margaret Nwton , MD|Margaret Nwton
+Reversal|They should never be patented|They should routinely be patented
+Scope alteration|They belong to everyone|They belong to a select few
+Deletion|never be used for profitable purposes|be used for profitable purposes
+Meaning-preserving|profitable purposes|profit-making purposes
+SS0369|Describe perceived declines in practical literacy and workplace competence and speculate about contributing factors.
+Deletion|actually had office personnel|had office personnel
+Deletion|could not file-|could file-
+Reversal|people are getting dumber|people are getting smarter
+Reversal|Maybe their brains are disturbed|Certainly their brains are disturbed
+Meaning-preserving|astounded|astonished
+SS0395|Oppose tax breaks for homeschoolers because public education is a collective civic responsibility.
+Deletion|is simply that|is that
+Deletion|we should not give|we should give
+Scope alteration|the entire adult population|only parents of schoolchildren
+Deletion|that does not exempt|that does exempt
+Meaning-preserving|civic responsibility|civic duty
+SS0410|Advocate teaching students to use digital research tools critically, illustrated by the challenges of writing Wikipedia entries.
+Deletion|very original assignment|original assignment
+Reversal|central in any debate|irrelevant in any debate
+Scope alteration|editors review all articles|editors review some articles
+Reversal|in the case of plagiarism or poor quality|in the case of originality or high quality
+Meaning-preserving|verifiable and well structured|verifiable and well organized
+SS0431|Attribute the media spectacle around royalty to deliberate historical promotion and elaborate public performances.
+Deletion|lethally expensive weddings|expensive weddings
+Misattribution|royal households ( aka|newspaper publishers ( aka
+Deletion|just did n't exist|just did exist
+Scope alteration|Prior to the Victorian era|During the Victorian era
+Meaning-preserving|public to devour|public to consume
+SS0432|Advocate separating college athletics' professional-training function from academic operations while preserving educational opportunities.
+Deletion|The answer to the dilemma is clear but unlikely|The answer to the dilemma is clear
+Reversal|divorce the franchise and the academic operations|merge the franchise and the academic operations
+Deletion|should not be expected to enroll|should be expected to enroll
+Scope alteration|most of Div II|all of Div II
+Meaning-preserving|academic support|educational support
+SS0440|Argue that school librarians provide specialized literary knowledge and critical information skills that teachers alone cannot replace.
+Deletion|extremely shallow knowledge|shallow knowledge
+Reversal|a tremendous base of knowledge|a negligible base of knowledge
+Scope alteration|one at most two classes|at least two classes
+Misattribution|librarians empower students|teachers alone empower students
+Meaning-preserving|validate information|verify information
+SS0454|Argue that reading and internet literacy require skilled teaching and that regularly available librarians are essential.
+Deletion|alas , but still|but still
+Deletion|this is n't a question|this is a question
+Reversal|a different skill from reading|the same skill as reading
+Scope alteration|available down the hall daily|available down the hall once a month
+Meaning-preserving|efficiently and critically|effectively and critically
+SS0455|Argue against treating extracurricular sports participation as equivalent to full participation in the school community.
+Deletion|only a small part|a small part
+Reversal|I think not|I think so
+Deletion|Those reasons do not disappear|Those reasons do disappear
+Scope alteration|after class|during class
+Meaning-preserving|classroom experience|experience in the classroom
+SS0456|Defend veganism as broadly accessible and beneficial while criticizing the article's evidence and claims.
+Deletion|widely disputed below|disputed below
+Scope alteration|all people need|some people need
+Reversal|a lower chance of heart disease|a higher chance of heart disease
+Reversal|should have done more research|should have done less research
+Meaning-preserving|plant sources|plant-based sources
+SS0461|Express optimism that Greece can obtain a better financial deal while remaining in the Euro.
+Deletion|shrewdly realized|realized
+Deletion|sky is not falling|sky is falling
+Reversal|Greece remains in the Euro|Greece leaves the Euro
+Misattribution|Papandreou has shrewdly realized|Europe's creditors have shrewdly realized
+Meaning-preserving|a better deal|a more favorable deal
+SS0479|Encourage openness to innovations in cleaner cars despite early imperfections, for the sake of cleaner air.
+Deletion|lovely planet|planet
+Reversal|We have to give inventions|We must refuse to give inventions
+Deletion|scary thought|thought
+Scope alteration|the first car and the first airplane|every car and every airplane
+Meaning-preserving|a chance|an opportunity
+SS0488|Criticize Facebook's lack of editorial oversight and portray it as a blog with limited useful functions.
+Deletion|faceless , nameless people|nameless people
+Reversal|ZERO oversight|FULL oversight
+Scope alteration|only useful for sharing photos|also useful for sharing photos
+Misattribution|from an editorial board|from ordinary users
+Meaning-preserving|posing as real journalist|pretending to be real journalists
+SS0491|Praise lawful farming practices and advocate addressing incentives and competition associated with unlawful labor.
+Deletion|Finally , someone|Someone
+Deletion|benefits not tied to|benefits tied to
+Scope alteration|competitors who use illegal labor|all competitors
+Reversal|less competition|more competition
+Meaning-preserving|perverse incentives|counterproductive incentives
+SS0513|Celebrate the architectural heritage of a small city made possible by patronage and internationally prominent designers.
+Deletion|eventually came to live|came to live
+Reversal|an international destination|a place of no international interest
+Scope alteration|none were local|all were local
+Reversal|through the generosity of a patron|despite the opposition of a patron
+Meaning-preserving|architectural treasures|architectural gems
